@@ -1,0 +1,910 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ysmael Eletricista Predial e Residencial 24h | Vitória da Conquista - BA</title>
+    <meta name="description"
+        content="Ysmael eletricista predial e residencial 24 hrs em Vitória da Conquista - BA. Nota 5,0 (76 avaliações no Google). Iluminação, LED, pendentes, tomadas, interruptores e A/C residencial.">
+
+    <!-- Fonte Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        darkBg: '#0F1115',
+                        cardBg: '#1A1D24',
+                        cardHover: '#222630',
+                        electric: '#FACC15',
+                        electricHover: '#EAB308',
+                        whatsapp: '#25D366',
+                        whatsappHover: '#20BD5A',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-darkBg text-gray-100 font-sans antialiased selection:bg-electric selection:text-darkBg">
+
+    <!-- Cabeçalho Fixo -->
+    <header class="fixed top-0 inset-x-0 z-50 bg-darkBg/95 backdrop-blur-md border-b border-gray-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 sm:h-20">
+                <!-- Logo / Marca -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div
+                        class="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-electric/15 border border-electric/50 flex items-center justify-center text-electric shadow-lg shadow-electric/10 group-hover:scale-105 transition-transform">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                        </svg>
+                    </div>
+                    <div class="leading-tight">
+                        <span class="block text-white font-extrabold text-base sm:text-lg tracking-tight">
+                            YSMAEL <span class="text-electric">ELETRICISTA</span>
+                        </span>
+                        <span class="block text-[11px] text-gray-400 font-semibold uppercase tracking-wider">
+                            Predial & Residencial • 24h
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Links de Navegação Desktop -->
+                <nav class="hidden md:flex items-center gap-6 text-sm font-semibold text-gray-300">
+                    <a href="#servicos" class="hover:text-electric transition-colors">Serviços</a>
+                    <a href="#trabalhos" class="hover:text-electric transition-colors">Trabalhos</a>
+                    <a href="#diferenciais" class="hover:text-electric transition-colors">Diferenciais</a>
+                    <a href="#avaliacoes" class="hover:text-electric transition-colors">Avaliações</a>
+                    <a href="#orcamento" class="hover:text-electric transition-colors">Orçamento</a>
+                </nav>
+
+                <!-- Botões de Ação do Cabeçalho -->
+                <div class="flex items-center gap-2 sm:gap-3">
+                    <a href="tel:+5577999328134"
+                        class="hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-xl border border-electric/40 bg-electric/10 text-electric hover:bg-electric hover:text-darkBg font-bold text-xs sm:text-sm transition-all">
+                        <span class="w-2 h-2 rounded-full bg-red-500 animate-ping"></span>
+                        Plantão 24h
+                    </a>
+                    <a href="https://wa.me/5577999328134?text=Ol%C3%A1%20Ysmael!%20Vi%20seu%20site%20e%20preciso%20de%20um%20atendimento%20el%C3%A9trico%20em%20Vit%C3%B3ria%20da%20Conquista."
+                        target="_blank" rel="noopener noreferrer"
+                        class="inline-flex items-center gap-2 px-3.5 sm:px-4 py-2.5 rounded-xl bg-whatsapp hover:bg-whatsappHover text-darkBg font-extrabold text-xs sm:text-sm shadow-lg shadow-whatsapp/20 transition-all active:scale-95">
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                            <path
+                                d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z" />
+                        </svg>
+                        <span>WhatsApp</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative pt-28 pb-16 sm:pt-36 sm:pb-24 overflow-hidden">
+        <!-- Iluminação decorativa -->
+        <div
+            class="absolute -top-20 right-0 w-[420px] sm:w-[680px] h-[320px] bg-electric/10 blur-[130px] rounded-full pointer-events-none">
+        </div>
+        <div
+            class="absolute bottom-0 left-0 w-[340px] h-[260px] bg-amber-500/10 blur-[120px] rounded-full pointer-events-none">
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+                <!-- Conteúdo Principal -->
+                <div class="lg:col-span-7 text-center lg:text-left">
+                    <div
+                        class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-cardBg border border-electric/35 text-electric text-xs sm:text-sm font-bold mb-6 shadow">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                        Aberto 24 Horas • Predial e Residencial em Vitória da Conquista - BA
+                    </div>
+
+                    <h1
+                        class="text-3xl sm:text-5xl lg:text-[52px] font-black text-white leading-[1.12] tracking-tight mb-6">
+                        Ysmael Eletricista <span class="text-electric">Predial e Residencial 24h</span> em Vitória da
+                        Conquista
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-gray-300 leading-relaxed mb-8 max-w-2xl mx-auto lg:mx-0">
+                        Resolvo seu problema elétrico com <strong>segurança, agilidade, capricho e preço justo</strong>.
+                        Atendimento 24 horas para casas, apartamentos e edifícios.
+                    </p>
+
+                    <!-- CTAs Principais -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 mb-8">
+                        <a href="https://wa.me/5577999328134?text=Ol%C3%A1%20Ysmael!%20Preciso%20de%20um%20or%C3%A7amento%20el%C3%A9trico%20em%20Vit%C3%B3ria%20da%20Conquista."
+                            target="_blank" rel="noopener noreferrer"
+                            class="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-7 py-4 rounded-2xl bg-whatsapp hover:bg-whatsappHover text-darkBg font-black text-base sm:text-lg shadow-xl shadow-whatsapp/20 transition-all hover:-translate-y-0.5 active:scale-95">
+                            <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+                                <path
+                                    d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z" />
+                            </svg>
+                            Chamar no WhatsApp Agora
+                        </a>
+
+                        <a href="#trabalhos"
+                            class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-2xl bg-cardBg hover:bg-cardHover border border-gray-700 text-white font-bold text-base sm:text-lg transition-all">
+                            Ver Trabalhos Realizados
+                        </a>
+                    </div>
+
+                    <!-- Prova Social Imediata -->
+                    <!-- <div
+                        class="inline-flex flex-wrap items-center justify-center lg:justify-start gap-3 px-4 py-3 rounded-2xl bg-cardBg/90 border border-gray-800">
+                        <span class="text-electric text-lg tracking-tighter" aria-label="5 estrelas">★★★★★</span>
+                        <span class="text-sm text-gray-200">
+                            <strong class="text-white font-extrabold">5,0 no Google</strong>
+                            <span class="text-gray-400">(76 avaliações)</span>
+                        </span>
+                        <span class="hidden sm:inline text-gray-600">•</span>
+                        <span class="text-xs font-bold text-emerald-400 bg-emerald-500/10 px-2.5 py-1 rounded-lg">
+                            Aberto 24 horas
+                        </span>
+                    </div> -->
+                </div>
+
+                <!-- Card de Resumo e Garantias Rápidas -->
+                <div class="lg:col-span-5">
+                    <div class="rounded-3xl bg-cardBg border border-gray-800 p-6 sm:p-8 shadow-2xl">
+                        <div class="flex items-center justify-between border-b border-gray-800 pb-5 mb-6">
+                            <div>
+                                <p class="text-xs uppercase tracking-wider text-gray-400 font-semibold">Telefone &
+                                    WhatsApp</p>
+                                <p class="text-xl font-black text-white mt-0.5">(77) 99932-8134</p>
+                            </div>
+                            <span
+                                class="px-3 py-1 rounded-full bg-electric text-darkBg font-extrabold text-xs uppercase">
+                                24 Horas
+                            </span>
+                        </div>
+
+                        <ul class="space-y-4 text-sm sm:text-base text-gray-200 mb-7">
+                            <li class="flex items-start gap-3">
+                                <span
+                                    class="w-5 h-5 rounded-full bg-electric/20 text-electric flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">✓</span>
+                                <span><strong>Atendimento 24 hrs:</strong> Pronto para emergências e serviços prediais
+                                    ou residenciais.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span
+                                    class="w-5 h-5 rounded-full bg-electric/20 text-electric flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">✓</span>
+                                <span><strong>Endereço:</strong> R. TG Dezessete, 13 - Espírito Santo, Vitória da
+                                    Conquista - BA, 45037-740.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span
+                                    class="w-5 h-5 rounded-full bg-electric/20 text-electric flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">✓</span>
+                                <span><strong>Capricho & Preço Justo:</strong> Execução detalhada, local mantido em
+                                    ordem.</span>
+                            </li>
+                        </ul>
+
+                        <div class="grid grid-cols-2 gap-3">
+                            <a href="tel:+5577999328134"
+                                class="flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-cardHover hover:bg-gray-700 border border-gray-700 text-white font-bold text-xs sm:text-sm transition-colors">
+                                📞 Ligar Agora
+                            </a>
+                            <a href="https://www.instagram.com/ysmael__eletricista__instalaco/" target="_blank"
+                                rel="noopener noreferrer"
+                                class="flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-electric/15 hover:bg-electric/25 border border-electric/40 text-electric font-bold text-xs sm:text-sm transition-colors">
+                                📸 Instagram
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Serviços -->
+    <section id="servicos" class="py-8 bg-cardBg/40 border-y border-gray-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
+                <span class="text-electric font-bold text-xs sm:text-sm uppercase tracking-widest">Serviços Prediais e
+                    Residenciais</span>
+                <h2 class="text-2xl sm:text-4xl font-black text-white mt-2 mb-4">
+                    Serviços Elétricos Especializados
+                </h2>
+                <p class="text-gray-400 text-sm sm:text-base">
+                    Instalações, manutenções e reparos completos com segurança, organização e atendimento 24 horas.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+                <!-- Card 1 -->
+                <div
+                    class="rounded-3xl bg-cardBg border border-gray-800 hover:border-electric/60 p-7 flex flex-col justify-between transition-all shadow-lg">
+                    <div>
+                        <div
+                            class="w-12 h-12 rounded-2xl bg-electric/15 border border-electric/30 text-electric flex items-center justify-center font-black text-lg mb-5">
+                            💡
+                        </div>
+                        <h3 class="text-xl font-extrabold text-white mb-2">Instalação de Iluminação Externa</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-5">
+                            Instalação de iluminação externa, fachadas, áreas abertas e pontos de luz decorativos com
+                            proteção contra intempéries.
+                        </p>
+                    </div>
+                    <a href="#orcamento" onclick="selecionarServico('Instalação de Iluminação Externa')"
+                        class="text-electric font-bold text-sm hover:underline">
+                        Solicitar orçamento →
+                    </a>
+                </div>
+
+                <!-- Card 2 -->
+                <div
+                    class="rounded-3xl bg-cardBg border border-gray-800 hover:border-electric/60 p-7 flex flex-col justify-between transition-all shadow-lg">
+                    <div>
+                        <div
+                            class="w-12 h-12 rounded-2xl bg-electric/15 border border-electric/30 text-electric flex items-center justify-center font-black text-lg mb-5">
+                            ✨
+                        </div>
+                        <h3 class="text-xl font-extrabold text-white mb-2">Instalação de Luminárias</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-5">
+                            Instalação de luminárias, pendentes, fitas de LED e spots com alinhamento preciso, capricho
+                            e atenção aos detalhes.
+                        </p>
+                    </div>
+                    <a href="#orcamento" onclick="selecionarServico('Instalação de Luminárias')"
+                        class="text-electric font-bold text-sm hover:underline">
+                        Solicitar orçamento →
+                    </a>
+                </div>
+
+                <!-- Card 3 -->
+                <div
+                    class="rounded-3xl bg-cardBg border border-gray-800 hover:border-electric/60 p-7 flex flex-col justify-between transition-all shadow-lg">
+                    <div>
+                        <div
+                            class="w-12 h-12 rounded-2xl bg-electric/15 border border-electric/30 text-electric flex items-center justify-center font-black text-lg mb-5">
+                            🔌
+                        </div>
+                        <h3 class="text-xl font-extrabold text-white mb-2">Tomadas e Interruptores</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-5">
+                            Instalação, realocação e reparo de tomadas e interruptores com conexões firmes, seguras e
+                            acabamento impecável.
+                        </p>
+                    </div>
+                    <a href="#orcamento"
+                        onclick="selecionarServico('Instalação, Realocação e Reparo de Tomadas e Interruptores')"
+                        class="text-electric font-bold text-sm hover:underline">
+                        Solicitar orçamento →
+                    </a>
+                </div>
+
+                <!-- Card 4 -->
+                <div
+                    class="rounded-3xl bg-cardBg border border-gray-800 hover:border-electric/60 p-7 flex flex-col justify-between transition-all shadow-lg">
+                    <div>
+                        <div
+                            class="w-12 h-12 rounded-2xl bg-electric/15 border border-electric/30 text-electric flex items-center justify-center font-black text-lg mb-5">
+                            ❄️
+                        </div>
+                        <h3 class="text-xl font-extrabold text-white mb-2">A/C Residencial</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-5">
+                            Preparação e suporte elétrico para ar-condicionado residencial, disjuntores dedicados e
+                            circuitos dimensionados.
+                        </p>
+                    </div>
+                    <a href="#orcamento" onclick="selecionarServico('A/C Residencial')"
+                        class="text-electric font-bold text-sm hover:underline">
+                        Solicitar orçamento →
+                    </a>
+                </div>
+
+                <!-- Card 5 -->
+                <div
+                    class="rounded-3xl bg-cardBg border border-gray-800 hover:border-electric/60 p-7 flex flex-col justify-between transition-all shadow-lg">
+                    <div>
+                        <div
+                            class="w-12 h-12 rounded-2xl bg-electric/15 border border-electric/30 text-electric flex items-center justify-center font-black text-lg mb-5">
+                            🏢
+                        </div>
+                        <h3 class="text-xl font-extrabold text-white mb-2">Atendimento Predial e Residencial 24h</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-5">
+                            Manutenção elétrica, quadros de distribuição, chuveiros e atendimento 24 horas para casas,
+                            apartamentos e prédios em VCA.
+                        </p>
+                    </div>
+                    <a href="#orcamento" onclick="selecionarServico('Atendimento Predial e Residencial 24h')"
+                        class="text-electric font-bold text-sm hover:underline">
+                        Chamar atendimento 24h →
+                    </a>
+                </div>
+
+                <!-- Card 6 -->
+                <div
+                    class="rounded-3xl bg-cardBg border border-gray-800 hover:border-electric/60 p-7 flex flex-col justify-between transition-all shadow-lg">
+                    <div>
+                        <div
+                            class="w-12 h-12 rounded-2xl bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 flex items-center justify-center font-black text-lg mb-5">
+                            ⚡
+                        </div>
+                        <h3 class="text-xl font-extrabold text-white mb-2">Quadros, Disjuntores e Reparos</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-5">
+                            Montagem organizada de quadros, substituição de disjuntores, instalação de chuveiros e
+                            correção de falhas elétricas.
+                        </p>
+                    </div>
+                    <a href="#orcamento" onclick="selecionarServico('Quadros, Disjuntores e Reparos')"
+                        class="text-electric font-bold text-sm hover:underline">
+                        Solicitar orçamento →
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Trabalhos Realizados (#trabalhos) -->
+    <section id="trabalhos" class="py-16 sm:py-24 bg-darkBg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
+                <span class="text-electric font-bold text-xs sm:text-sm uppercase tracking-widest">Portfólio na
+                    Prática</span>
+                <h2 class="text-2xl sm:text-4xl font-black text-white mt-2 mb-4">
+                    Trabalhos Realizados
+                </h2>
+                <p class="text-gray-400 text-sm sm:text-base">
+                    Confira serviços executados em residências, comércios e áreas prediais em Vitória da Conquista - BA.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+                <!-- 1. Quadro Elétrico e Comandos -->
+                <figure
+                    class="group rounded-3xl overflow-hidden bg-cardBg border border-gray-800 hover:border-electric/60 transition-all shadow-lg">
+                    <div class="aspect-[4/3] overflow-hidden bg-gray-900">
+                        <img src="unnamed (8).webp"
+                            alt="Quadro Elétrico e Comandos — Montagem organizada com disjuntores, DPS, barramentos e contatores"
+                            loading="lazy"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <figcaption class="p-5">
+                        <h3 class="text-white font-extrabold text-base">Quadro Elétrico e Comandos</h3>
+                        <p class="text-gray-400 text-xs sm:text-sm mt-1">Montagem organizada com disjuntores, DPS,
+                            barramentos e contatores</p>
+                    </figcaption>
+                </figure>
+
+                <!-- 2. Pendentes e Arandela -->
+                <figure
+                    class="group rounded-3xl overflow-hidden bg-cardBg border border-gray-800 hover:border-electric/60 transition-all shadow-lg">
+                    <div class="aspect-[4/3] overflow-hidden bg-gray-900">
+                        <img src="unnamed (2).webp"
+                            alt="Pendentes e Arandela — Instalação de iluminação decorativa em área gourmet/residencial"
+                            loading="lazy"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <figcaption class="p-5">
+                        <h3 class="text-white font-extrabold text-base">Pendentes e Arandela</h3>
+                        <p class="text-gray-400 text-xs sm:text-sm mt-1">Instalação de iluminação decorativa em área
+                            gourmet/residencial</p>
+                    </figcaption>
+                </figure>
+
+                <!-- 3. Iluminação Comercial -->
+                <figure
+                    class="group rounded-3xl overflow-hidden bg-cardBg border border-gray-800 hover:border-electric/60 transition-all shadow-lg">
+                    <div class="aspect-[4/3] overflow-hidden bg-gray-900">
+                        <img src="unnamed (6).webp"
+                            alt="Iluminação Comercial — Instalação de spots embutidos e iluminação de destaque para loja"
+                            loading="lazy"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <figcaption class="p-5">
+                        <h3 class="text-white font-extrabold text-base">Iluminação Comercial</h3>
+                        <p class="text-gray-400 text-xs sm:text-sm mt-1">Instalação de spots embutidos e iluminação de
+                            destaque para loja</p>
+                    </figcaption>
+                </figure>
+
+                <!-- 4. Spots e Forro de Gesso -->
+                <figure
+                    class="group rounded-3xl overflow-hidden bg-cardBg border border-gray-800 hover:border-electric/60 transition-all shadow-lg">
+                    <div class="aspect-[4/3] overflow-hidden bg-gray-900">
+                        <img src="unnamed (3).webp"
+                            alt="Spots e Forro de Gesso — Distribuição de pontos de luz para ambiente comercial"
+                            loading="lazy"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <figcaption class="p-5">
+                        <h3 class="text-white font-extrabold text-base">Spots e Forro de Gesso</h3>
+                        <p class="text-gray-400 text-xs sm:text-sm mt-1">Distribuição de pontos de luz para ambiente
+                            comercial</p>
+                    </figcaption>
+                </figure>
+
+                <!-- 5. Fitas de LED Planejadas -->
+                <figure
+                    class="group rounded-3xl overflow-hidden bg-cardBg border border-gray-800 hover:border-electric/60 transition-all shadow-lg">
+                    <div class="aspect-[4/3] overflow-hidden bg-gray-900">
+                        <img src="unnamed (4).webp"
+                            alt="Fitas de LED Planejadas — Iluminação indireta em prateleira e painel residencial"
+                            loading="lazy"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <figcaption class="p-5">
+                        <h3 class="text-white font-extrabold text-base">Fitas de LED Planejadas</h3>
+                        <p class="text-gray-400 text-xs sm:text-sm mt-1">Iluminação indireta em prateleira e painel
+                            residencial</p>
+                    </figcaption>
+                </figure>
+
+                <!-- 6. Lustre e Pé-Direito Duplo -->
+                <figure
+                    class="group rounded-3xl overflow-hidden bg-cardBg border border-gray-800 hover:border-electric/60 transition-all shadow-lg">
+                    <div class="aspect-[4/3] overflow-hidden bg-gray-900">
+                        <img src="unnamed (10).webp"
+                            alt="Lustre e Pé-Direito Duplo — Instalação de pendente moderno e spots no forro de gesso"
+                            loading="lazy"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <figcaption class="p-5">
+                        <h3 class="text-white font-extrabold text-base">Lustre e Pé-Direito Duplo</h3>
+                        <p class="text-gray-400 text-xs sm:text-sm mt-1">Instalação de pendente moderno e spots no forro
+                            de gesso</p>
+                    </figcaption>
+                </figure>
+
+                <!-- 7. Chuveiro Elétrico -->
+                <figure
+                    class="group rounded-3xl overflow-hidden bg-cardBg border border-gray-800 hover:border-electric/60 transition-all shadow-lg">
+                    <div class="aspect-[4/3] overflow-hidden bg-gray-900">
+                        <img src="unnamed (9).webp"
+                            alt="Chuveiro Elétrico — Instalação, conexão elétrica e teste de funcionamento"
+                            loading="lazy"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <figcaption class="p-5">
+                        <h3 class="text-white font-extrabold text-base">Chuveiro Elétrico</h3>
+                        <p class="text-gray-400 text-xs sm:text-sm mt-1">Instalação, conexão elétrica e teste de
+                            funcionamento</p>
+                    </figcaption>
+                </figure>
+
+                <!-- 8. Instalação em Campo -->
+                <figure
+                    class="group rounded-3xl overflow-hidden bg-cardBg border border-gray-800 hover:border-electric/60 transition-all shadow-lg">
+                    <div class="aspect-[4/3] overflow-hidden bg-gray-900">
+                        <img src="unnamed (5).webp"
+                            alt="Instalação em Campo — Atendimento no bairro Candeias em Vitória da Conquista"
+                            loading="lazy"
+                            class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <figcaption class="p-5">
+                        <h3 class="text-white font-extrabold text-base">Instalação em Campo</h3>
+                        <p class="text-gray-400 text-xs sm:text-sm mt-1">Atendimento no bairro Candeias em Vitória da
+                            Conquista</p>
+                    </figcaption>
+                </figure>
+
+                <!-- 9. Revisão e Reparo de Tomadas -->
+                <figure
+                    class="group rounded-3xl overflow-hidden bg-cardBg border border-gray-800 hover:border-electric/60 transition-all shadow-lg">
+                    <div class="aspect-[4/3] overflow-hidden bg-gray-900">
+                        <img src="unnamed.webp"
+                            alt="Revisão e Reparo de Tomadas — Inspeção e correção segura de conexões internas"
+                            loading="lazy"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                    </div>
+                    <figcaption class="p-5">
+                        <h3 class="text-white font-extrabold text-base">Revisão e Reparo de Tomadas</h3>
+                        <p class="text-gray-400 text-xs sm:text-sm mt-1">Inspeção e correção segura de conexões internas
+                        </p>
+                    </figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Diferenciais -->
+    <section id="diferenciais" class="py-16 sm:py-24 bg-cardBg/40 border-y border-gray-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
+                <span class="text-electric font-bold text-xs sm:text-sm uppercase tracking-widest">Por que os clientes
+                    recomendam</span>
+                <h2 class="text-2xl sm:text-4xl font-black text-white mt-2 mb-4">
+                    Diferenciais do Ysmael Eletricista
+                </h2>
+                <p class="text-gray-400 text-sm sm:text-base">
+                    Nota 5,0 em 76 avaliações no Google construída com atendimento 24h, capricho, organização e preço
+                    justo.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="rounded-3xl bg-cardBg border border-gray-800 p-6">
+                    <div
+                        class="w-12 h-12 rounded-2xl bg-electric text-darkBg flex items-center justify-center font-black text-lg mb-4 shadow-lg shadow-electric/20">
+                        24h
+                    </div>
+                    <h3 class="text-lg font-extrabold text-white mb-2">Atendimento 24 Horas</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Disponibilidade 24h para atendimento residencial e predial em Vitória da Conquista - BA.
+                    </p>
+                </div>
+
+                <div class="rounded-3xl bg-cardBg border border-gray-800 p-6">
+                    <div
+                        class="w-12 h-12 rounded-2xl bg-electric/15 border border-electric/40 text-electric flex items-center justify-center font-black text-lg mb-4">
+                        ✦
+                    </div>
+                    <h3 class="text-lg font-extrabold text-white mb-2">Capricho e Organização</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Atenção aos detalhes na instalação e ambiente mantido em ordem após a conclusão do serviço.
+                    </p>
+                </div>
+
+                <div class="rounded-3xl bg-cardBg border border-gray-800 p-6">
+                    <div
+                        class="w-12 h-12 rounded-2xl bg-electric/15 border border-electric/40 text-electric flex items-center justify-center font-black text-lg mb-4">
+                        $
+                    </div>
+                    <h3 class="text-lg font-extrabold text-white mb-2">Preço Justo</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Valores transparentes e justos, reconhecidos pelos clientes nas avaliações do Google.
+                    </p>
+                </div>
+
+                <div class="rounded-3xl bg-cardBg border border-gray-800 p-6">
+                    <div
+                        class="w-12 h-12 rounded-2xl bg-electric/15 border border-electric/40 text-electric flex items-center justify-center font-black text-lg mb-4">
+                        ⚡
+                    </div>
+                    <h3 class="text-lg font-extrabold text-white mb-2">Resposta Rápida</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Atendimento ágil (0–1h), pontualidade e execução direta sem enrolação.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Avaliações Reais -->
+    <section id="avaliacoes" class="py-16 sm:py-24 bg-darkBg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+                <div>
+                    <span class="text-electric font-bold text-xs sm:text-sm uppercase tracking-widest">Avaliações no
+                        Google</span>
+                    <h2 class="text-2xl sm:text-4xl font-black text-white mt-2">
+                        O que dizem quem já contratou
+                    </h2>
+                </div>
+                <div
+                    class="inline-flex items-center gap-4 px-5 py-3.5 rounded-2xl bg-cardBg border border-electric/35 shadow-lg self-start md:self-auto">
+                    <span class="text-3xl font-black text-white">5,0</span>
+                    <div>
+                        <div class="text-electric text-base leading-none">★★★★★</div>
+                        <p class="text-xs text-gray-400 mt-1 font-medium">76 avaliações • Aberto 24h</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- 1. Ariedne Borges -->
+                <article
+                    class="rounded-3xl bg-cardBg border border-gray-800 p-6 flex flex-col justify-between shadow-lg">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <h3 class="font-bold text-white text-sm">Ariedne Borges</h3>
+                            <span class="text-electric text-xs">★★★★★</span>
+                        </div>
+                        <p class="text-gray-300 text-sm leading-relaxed italic">
+                            "Excelente profissional! Muito educado, gentil e atencioso, realiza o serviço com capricho,
+                            responsabilidade e qualidade. Além disso, cobra um preço justo."
+                        </p>
+                    </div>
+                    <p class="text-xs text-gray-500 mt-4 pt-3 border-t border-gray-800/80">Avaliação Google • Preço
+                        razoável</p>
+                </article>
+
+                <!-- 2. Livia Dantas -->
+                <article
+                    class="rounded-3xl bg-cardBg border border-gray-800 p-6 flex flex-col justify-between shadow-lg">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <h3 class="font-bold text-white text-sm">Livia Dantas</h3>
+                            <span class="text-electric text-xs">★★★★★</span>
+                        </div>
+                        <p class="text-gray-300 text-sm leading-relaxed italic">
+                            "Amei o trabalho do Ismael! Fez a instalação das fitas de LED e dos pendentes com muito
+                            cuidado, capricho e atenção aos detalhes. Recomendo de olhos fechados!"
+                        </p>
+                    </div>
+                    <p class="text-xs text-gray-500 mt-4 pt-3 border-t border-gray-800/80">Instalação de luminárias •
+                        Resposta 0–1h</p>
+                </article>
+
+                <!-- 3. Eric William de Souza -->
+                <article
+                    class="rounded-3xl bg-cardBg border border-gray-800 p-6 flex flex-col justify-between shadow-lg">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <h3 class="font-bold text-white text-sm">Eric William de Souza</h3>
+                            <span class="text-electric text-xs">★★★★★</span>
+                        </div>
+                        <p class="text-gray-300 text-sm leading-relaxed italic">
+                            "Um dos melhores profissionais que contratei para realização de serviços. Foi atencioso,
+                            rápido na execução do trabalho, pontual e cobrou um preço muito justo, além de manter o
+                            local em ordem após o serviço."
+                        </p>
+                    </div>
+                    <p class="text-xs text-gray-500 mt-4 pt-3 border-t border-gray-800/80">Realocação de tomadas e
+                        interruptores • 0–1h</p>
+                </article>
+
+                <!-- 4. Adrielly Rodrigues -->
+                <article
+                    class="rounded-3xl bg-cardBg border border-gray-800 p-6 flex flex-col justify-between shadow-lg">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <h3 class="font-bold text-white text-sm">Adrielly Rodrigues</h3>
+                            <span class="text-electric text-xs">★★★★★</span>
+                        </div>
+                        <p class="text-gray-300 text-sm leading-relaxed italic">
+                            "Ótimo profissional, atencioso e competente !"
+                        </p>
+                    </div>
+                    <p class="text-xs text-gray-500 mt-4 pt-3 border-t border-gray-800/80">Avaliação Google • 5 estrelas
+                    </p>
+                </article>
+
+                <!-- 5. Matheus Carvalho M. O. -->
+                <article
+                    class="rounded-3xl bg-cardBg border border-gray-800 p-6 flex flex-col justify-between shadow-lg">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <div>
+                                <h3 class="font-bold text-white text-sm">Matheus Carvalho M. O.</h3>
+                                <span class="text-[11px] text-gray-400">Local Guide</span>
+                            </div>
+                            <span class="text-electric text-xs">★★★★★</span>
+                        </div>
+                        <p class="text-gray-300 text-sm leading-relaxed italic">
+                            "Excelente profissional, pontual, compromissado e correto. Referência de profissional em
+                            VCA."
+                        </p>
+                    </div>
+                    <p class="text-xs text-gray-500 mt-4 pt-3 border-t border-gray-800/80">Vitória da Conquista - BA</p>
+                </article>
+
+                <!-- 6. Anael Victor Sousa Prisco -->
+                <article
+                    class="rounded-3xl bg-cardBg border border-gray-800 p-6 flex flex-col justify-between shadow-lg">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <h3 class="font-bold text-white text-sm">Anael Victor Sousa Prisco</h3>
+                            <span class="text-electric text-xs">★★★★★</span>
+                        </div>
+                        <p class="text-gray-300 text-sm leading-relaxed italic">
+                            "Ótimo! Pode chamar que ele vem rápido e faz o trabalho sem enrolação, recomendo."
+                        </p>
+                    </div>
+                    <p class="text-xs text-gray-500 mt-4 pt-3 border-t border-gray-800/80">Atendimento rápido • 5
+                        estrelas</p>
+                </article>
+
+                <!-- 7. Eliane Tianeze -->
+                <article
+                    class="rounded-3xl bg-cardBg border border-gray-800 p-6 flex flex-col justify-between shadow-lg md:col-span-2 lg:col-span-1">
+                    <div>
+                        <div class="flex items-center justify-between mb-3">
+                            <h3 class="font-bold text-white text-sm">Eliane Tianeze</h3>
+                            <span class="text-electric text-xs">★★★★★</span>
+                        </div>
+                        <p class="text-gray-300 text-sm leading-relaxed italic">
+                            "Profissional maravilhoso, trabalho impecável, valor justo."
+                        </p>
+                    </div>
+                    <p class="text-xs text-gray-500 mt-4 pt-3 border-t border-gray-800/80">Reparo de tomadas e
+                        interruptores</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gerador Interativo de Orçamento no WhatsApp -->
+    <section id="orcamento" class="py-16 sm:py-24 bg-cardBg/40 border-t border-gray-800/80">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="rounded-3xl bg-cardBg border border-electric/35 p-6 sm:p-10 shadow-2xl">
+                <div class="text-center max-w-2xl mx-auto mb-8">
+                    <span
+                        class="inline-block px-3.5 py-1 rounded-full bg-electric/15 text-electric text-xs font-bold uppercase tracking-wider mb-3">
+                        Orçamento Direto no WhatsApp
+                    </span>
+                    <h2 class="text-2xl sm:text-3xl font-black text-white mb-2">
+                        Solicite seu Orçamento com o Ysmael
+                    </h2>
+                    <p class="text-gray-400 text-sm sm:text-base">
+                        Preencha os campos abaixo e abra o WhatsApp <strong class="text-gray-200">(77)
+                            99932-8134</strong> com sua mensagem pronta.
+                    </p>
+                </div>
+
+                <form id="formOrcamentoYsmael" class="space-y-5">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <div>
+                            <label for="nomeCliente" class="block text-sm font-semibold text-gray-200 mb-1.5">Seu
+                                Nome</label>
+                            <input type="text" id="nomeCliente" required placeholder="Ex: Livia Dantas"
+                                class="w-full px-4 py-3.5 rounded-xl bg-darkBg border border-gray-700 text-white placeholder-gray-500 focus:outline-none focus:border-electric transition-colors">
+                        </div>
+
+                        <div>
+                            <label for="bairroCliente" class="block text-sm font-semibold text-gray-200 mb-1.5">Bairro /
+                                Endereço em VCA</label>
+                            <input type="text" id="bairroCliente" required
+                                placeholder="Ex: Espírito Santo, Candeias, Recreio..."
+                                class="w-full px-4 py-3.5 rounded-xl bg-darkBg border border-gray-700 text-white placeholder-gray-500 focus:outline-none focus:border-electric transition-colors">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                        <div>
+                            <label for="tipoServico" class="block text-sm font-semibold text-gray-200 mb-1.5">Tipo de
+                                Serviço</label>
+                            <select id="tipoServico"
+                                class="w-full px-4 py-3.5 rounded-xl bg-darkBg border border-gray-700 text-white focus:outline-none focus:border-electric transition-colors">
+                                <option value="Instalação de Iluminação Externa">Instalação de Iluminação Externa
+                                </option>
+                                <option value="Instalação de Luminárias">Instalação de Luminárias</option>
+                                <option value="Instalação, Realocação e Reparo de Tomadas e Interruptores">Tomadas e
+                                    Interruptores (Instalar / Realocar / Reparar)</option>
+                                <option value="A/C Residencial">A/C Residencial</option>
+                                <option value="Atendimento Predial e Residencial 24h">Atendimento Predial e Residencial
+                                    24h</option>
+                                <option value="Quadros, Disjuntores e Reparos">Quadros, Disjuntores e Reparos</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="urgenciaServico"
+                                class="block text-sm font-semibold text-gray-200 mb-1.5">Urgência</label>
+                            <select id="urgenciaServico"
+                                class="w-full px-4 py-3.5 rounded-xl bg-darkBg border border-gray-700 text-white focus:outline-none focus:border-electric transition-colors">
+                                <option value="Urgente / Hoje (Plantão 24h)">Urgente / Hoje (Plantão 24h)</option>
+                                <option value="Nos próximos dias">Nos próximos dias</option>
+                                <option value="Agendamento / Orçamento prévio">Agendamento / Orçamento prévio</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="detalhesServico" class="block text-sm font-semibold text-gray-200 mb-1.5">Detalhes
+                            do Serviço</label>
+                        <textarea id="detalhesServico" rows="3" required
+                            placeholder="Ex: Instalação de fita de LED e pendentes na sala, ou troca/realocação de tomadas..."
+                            class="w-full px-4 py-3.5 rounded-xl bg-darkBg border border-gray-700 text-white placeholder-gray-500 focus:outline-none focus:border-electric transition-colors"></textarea>
+                    </div>
+
+                    <button type="submit"
+                        class="w-full flex items-center justify-center gap-3 py-4 px-6 rounded-2xl bg-whatsapp hover:bg-whatsappHover text-darkBg font-black text-base sm:text-lg shadow-xl shadow-whatsapp/20 transition-all hover:-translate-y-0.5 active:scale-95">
+                        <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+                            <path
+                                d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z" />
+                        </svg>
+                        Enviar Mensagem Formatada no WhatsApp
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="bg-cardBg border-t border-gray-800 pt-12 pb-24 sm:pb-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-gray-800">
+                <div>
+                    <h3 class="text-white font-extrabold text-base mb-2">
+                        Ysmael eletricista predial e residencial 24 hrs
+                    </h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Atendimento 24 horas em Vitória da Conquista - BA com foco em segurança, capricho, organização e
+                        preço justo.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-3">Endereço & Atendimento</h4>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        📍 R. TG Dezessete, 13 - Espírito Santo, Vitória da Conquista - BA, 45037-740<br>
+                        🕒 Aberto 24 horas • ★ 5,0 (76 avaliações)
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-3">Contato & Redes</h4>
+                    <ul class="space-y-2 text-sm text-gray-300">
+                        <li>
+                            Telefone / WhatsApp:
+                            <a href="tel:+5577999328134" class="text-electric font-bold hover:underline">(77)
+                                99932-8134</a>
+                        </li>
+                        <li>
+                            Instagram:
+                            <a href="https://www.instagram.com/ysmael__eletricista__instalaco/" target="_blank"
+                                rel="noopener noreferrer"
+                                class="text-electric font-semibold hover:underline">@ysmael__eletricista__instalaco</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-gray-500 gap-3">
+                <p>© <span id="anoAtual"></span> Ysmael Eletricista Predial e Residencial 24h. Todos os direitos
+                    reservados.</p>
+                <p>Vitória da Conquista - Bahia</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão Flutuante do WhatsApp -->
+    <a href="https://wa.me/5577999328134?text=Ol%C3%A1%20Ysmael!%20Preciso%20de%20atendimento%20el%C3%A9trico%20em%20Vit%C3%B3ria%20da%20Conquista."
+        target="_blank" rel="noopener noreferrer" aria-label="Falar com Ysmael Eletricista no WhatsApp"
+        class="fixed bottom-5 right-5 z-50 flex items-center gap-2.5 bg-whatsapp hover:bg-whatsappHover text-darkBg font-black px-4 py-3.5 sm:px-5 sm:py-4 rounded-full shadow-2xl shadow-whatsapp/40 transition-transform hover:scale-105 active:scale-95">
+        <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+            <path
+                d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z" />
+        </svg>
+        <span class="hidden sm:inline text-sm">WhatsApp 24h</span>
+    </a>
+
+    <script>
+        // Atualiza o ano atual no rodapé
+        document.getElementById('anoAtual').textContent = new Date().getFullYear();
+
+        // Preenche automaticamente o tipo de serviço ao clicar em um card
+        function selecionarServico(servico) {
+            const select = document.getElementById('tipoServico');
+            if (select) {
+                for (let i = 0; i < select.options.length; i++) {
+                    if (select.options[i].value === servico) {
+                        select.selectedIndex = i;
+                        break;
+                    }
+                }
+            }
+        }
+
+        // Envia os dados preenchidos formatados para o WhatsApp do Ysmael
+        document.getElementById('formOrcamentoYsmael').addEventListener('submit', function (event) {
+            event.preventDefault();
+
+            const nome = document.getElementById('nomeCliente').value.trim();
+            const bairro = document.getElementById('bairroCliente').value.trim();
+            const servico = document.getElementById('tipoServico').value;
+            const urgencia = document.getElementById('urgenciaServico').value;
+            const detalhes = document.getElementById('detalhesServico').value.trim();
+
+            const telefone = '5577999328134';
+            const texto =
+                `Olá Ysmael! Vim pelo site e gostaria de solicitar um orçamento:\n\n` +
+                `👤 *Nome:* ${nome}\n` +
+                `📍 *Bairro/Endereço:* ${bairro} (Vitória da Conquista - BA)\n` +
+                `⚡ *Serviço:* ${servico}\n` +
+                `🕒 *Urgência:* ${urgencia}\n` +
+                `📝 *Detalhes:* ${detalhes}`;
+
+            const url = `https://wa.me/${telefone}?text=${encodeURIComponent(texto)}`;
+            window.open(url, '_blank', 'noopener,noreferrer');
+        });
+    </script>
+</body>
+
+</html>
